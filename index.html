@@ -1,0 +1,207 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Medi Diary</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- remixicon -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/remixicon@4.2.0/fonts/remixicon.css"
+    rel="stylesheet"
+  />
+</head>
+<body>
+
+  <!-- background -->
+  <div class="bg-light"></div>
+
+  <!-- left floating nav -->
+  <div class="floating-menu">
+    <button class="active"><i class="ri-home-5-fill"></i></button>
+    <button><i class="ri-heart-3-fill"></i></button>
+    <button><i class="ri-book-open-fill"></i></button>
+  </div>
+
+  <!-- main -->
+  <main class="diary-app">
+
+    <!-- LEFT PAGE -->
+    <section class="page cover-page">
+
+      <div class="profile-mini">
+        <img src="https://i.imgur.com/K4Q0J9K.png" alt="">
+        <span>오늘도 건강한 하루</span>
+      </div>
+
+      <div class="title-wrap">
+        <h1>My Medi Diary</h1>
+        <p>건강한 습관이 쌓이는 나만의 다이어리</p>
+      </div>
+
+      <div class="bunny-area">
+        <img
+          class="bunny"
+          src="https://i.imgur.com/2DhmtJ4.png"
+          alt=""
+        />
+
+        <div class="float-heart">💗</div>
+      </div>
+
+      <div class="main-btns">
+        <button class="primary-btn">
+          오늘의 계획 시작하기
+        </button>
+
+        <button class="sub-btn">
+          지난 다이어리 보기
+        </button>
+      </div>
+
+      <div class="bottom-icons">
+        <div class="icon-item">
+          <i class="ri-computer-line"></i>
+          <span>워크스테이션</span>
+        </div>
+
+        <div class="icon-item">
+          <i class="ri-run-line"></i>
+          <span>운동 가이드</span>
+        </div>
+
+        <div class="icon-item">
+          <i class="ri-body-scan-line"></i>
+          <span>자세 교정</span>
+        </div>
+
+        <div class="icon-item">
+          <i class="ri-message-2-line"></i>
+          <span>리뷰</span>
+        </div>
+
+        <div class="icon-item">
+          <i class="ri-settings-3-line"></i>
+          <span>설정</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- RIGHT PAGE -->
+    <section class="page content-page">
+
+      <div class="greeting">
+        <h2>Good Morning ☀️</h2>
+        <p>날씨도 좋고, 운동 가볍게 시작해볼까요?</p>
+      </div>
+
+      <div class="cards">
+
+        <div class="card blue">
+          <div class="text">
+            <h3>1. MEDI-TRUST</h3>
+            <p>나의 신뢰할 수 있는 건강 정보</p>
+            <button>바로가기</button>
+          </div>
+
+          <img src="https://i.imgur.com/zx7m7bJ.png" alt="">
+        </div>
+
+        <div class="card green">
+          <div class="text">
+            <h3>2. EASY ACTIVITY</h3>
+            <p>쉽고 재미있는 활동으로 건강 챙기기</p>
+            <button>바로가기</button>
+          </div>
+
+          <img src="https://i.imgur.com/eH3c4lM.png" alt="">
+        </div>
+
+        <div class="card purple">
+          <div class="text">
+            <h3>3. MY DASHBOARD</h3>
+            <p>내 건강 상태 한눈에 보기</p>
+            <button>바로가기</button>
+          </div>
+
+          <img src="https://i.imgur.com/tTFV0Ma.png" alt="">
+        </div>
+
+        <div class="card orange">
+          <div class="text">
+            <h3>4. SOCIAL REVIEW</h3>
+            <p>함께 나누고, 응원받는 공간</p>
+            <button>바로가기</button>
+          </div>
+
+          <img src="https://i.imgur.com/Nq0kRQQ.png" alt="">
+        </div>
+
+      </div>
+
+      <!-- side tabs -->
+      <div class="side-tabs">
+        <button class="tab blue">1</button>
+        <button class="tab green">2</button>
+        <button class="tab purple">3</button>
+        <button class="tab orange">4</button>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- bottom nav -->
+  <nav class="bottom-nav">
+
+    <a href="#" class="active">
+      <i class="ri-home-4-line"></i>
+      <span>홈</span>
+    </a>
+
+    <a href="#">
+      <i class="ri-computer-line"></i>
+      <span>워크스테이션</span>
+    </a>
+
+    <a href="#">
+      <i class="ri-run-line"></i>
+      <span>운동 가이드</span>
+    </a>
+
+    <a href="#">
+      <i class="ri-body-scan-line"></i>
+      <span>자세 교정</span>
+    </a>
+
+    <a href="#">
+      <i class="ri-message-3-line"></i>
+      <span>리뷰</span>
+    </a>
+
+    <a href="#">
+      <i class="ri-settings-3-line"></i>
+      <span>설정</span>
+    </a>
+
+  </nav>
+
+  <!-- popup -->
+  <div class="popup-card" id="popup">
+    <div class="popup-inner">
+      <h3>✨ 오늘의 건강 팁</h3>
+      <p>
+        물 2L 마시기 + 가벼운 스트레칭 10분!
+      </p>
+
+      <button id="closePopup">닫기</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
